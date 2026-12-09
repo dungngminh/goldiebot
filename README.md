@@ -3,9 +3,9 @@
 ## Latest Snapshot (Vàng 9999) 🪙
 
 <!--SNAPSHOT_DETAILS_START-->
-Last checked (UTC): Thứ Tư, 09/12/2026 01:40:39 UTC ⏰
-- **Buy:** 12.240.000đ 🟢
-- **Sell:** 12.420.000đ 🟠
+Last checked (UTC): Thứ Tư, 09/12/2026 14:20:08 UTC ⏰
+- **Buy:** 12.260.000đ 🟢
+- **Sell:** 12.440.000đ 🟠
 - **Source:** https://kimkhanhviethung.vn/tra-cuu-gia-vang.html 🔗
 <!--SNAPSHOT_DETAILS_END-->
 
